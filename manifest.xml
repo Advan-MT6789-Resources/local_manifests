@@ -2,11 +2,17 @@
 <manifest>
   <remote fetch="https://github.com/Advan-MT6789-Resources"
           name="advan-dev"
-          revision="lineage-23.1" />
+          revision="pos/sixteen-qpr1" />
+
+  <remove-project path="frameworks/native" name="PixelOS-AOSP/android_frameworks_native" groups="pdk" remote="github" />
+  <project path="frameworks/native" name="roms-experimental/android_frameworks_native" remote="github" revision="sixteen-qpr1" />
+
+  <remove-project path="external/wpa_supplicant_8" name="platform/external/wpa_supplicant_8" groups="pdk" />
+  <project path="external/wpa_supplicant_8" name="roms-experimental/android_external_wpa_supplicant_8" remote="github" revision="sixteen-qpr1" />
 
   <!-- Sync required hals and sepolicy -->
   <project path="device/mediatek/sepolicy_vndr" name="LineageOS/android_device_mediatek_sepolicy_vndr" remote="github" revision="lineage-23.1" />
-  <project path="hardware/mediatek" name="LineageOS/android_hardware_mediatek" remote="github" revision="lineage-23.1" />
+  <project path="hardware/mediatek" name="roms-experimental/android_hardware_mediatek" remote="github" revision="lineage-23.1" />
 
   <!-- Sync common trees -->
   <project path="device/advan/mt6789-common" name="android_device_advan_mt6789-common" remote="advan-dev" />
